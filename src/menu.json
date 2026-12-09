@@ -1,0 +1,1012 @@
+[
+ {
+  "name": "Hamburguesas",
+  "products": [
+   {
+    "name": "Hamburguesa común · x1",
+    "price": 210,
+    "emoji": "🍔",
+    "ingredients": [
+     "Big Mac",
+     "Huevo",
+     "Cheddar / Muzzarella"
+    ]
+   },
+   {
+    "name": "Hamburguesa común · x2",
+    "price": 290,
+    "emoji": "🍔",
+    "ingredients": [
+     "Big Mac",
+     "Huevo",
+     "Cheddar / Muzzarella"
+    ]
+   },
+   {
+    "name": "Hamburguesa común · x3",
+    "price": 380,
+    "emoji": "🍔",
+    "ingredients": [
+     "Big Mac",
+     "Huevo",
+     "Cheddar / Muzzarella"
+    ]
+   },
+   {
+    "name": "Hamburguesa clásica · x1",
+    "price": 270,
+    "emoji": "🍔",
+    "ingredients": [
+     "Big Mac",
+     "Huevo",
+     "Cheddar",
+     "Cebolla",
+     "Panceta"
+    ]
+   },
+   {
+    "name": "Hamburguesa clásica · x2",
+    "price": 360,
+    "emoji": "🍔",
+    "ingredients": [
+     "Big Mac",
+     "Huevo",
+     "Cheddar",
+     "Cebolla",
+     "Panceta"
+    ]
+   },
+   {
+    "name": "Hamburguesa clásica · x3",
+    "price": 450,
+    "emoji": "🍔",
+    "ingredients": [
+     "Big Mac",
+     "Huevo",
+     "Cheddar",
+     "Cebolla",
+     "Panceta"
+    ]
+   },
+   {
+    "name": "Hamburguesa de palta · x1",
+    "price": 290,
+    "emoji": "🍔",
+    "ingredients": [
+     "BBQ",
+     "Cebollita",
+     "Cheddar",
+     "Palta",
+     "Huevo",
+     "Pepinillo"
+    ]
+   },
+   {
+    "name": "Hamburguesa de palta · x2",
+    "price": 380,
+    "emoji": "🍔",
+    "ingredients": [
+     "BBQ",
+     "Cebollita",
+     "Cheddar",
+     "Palta",
+     "Huevo",
+     "Pepinillo"
+    ]
+   },
+   {
+    "name": "Hamburguesa de palta · x3",
+    "price": 470,
+    "emoji": "🍔",
+    "ingredients": [
+     "BBQ",
+     "Cebollita",
+     "Cheddar",
+     "Palta",
+     "Huevo",
+     "Pepinillo"
+    ]
+   },
+   {
+    "name": "Hamburguesa tradicional · x1",
+    "price": 300,
+    "emoji": "🍔",
+    "ingredients": [
+     "Aderezos",
+     "Lechuga",
+     "Tomate",
+     "Jamón",
+     "Panceta",
+     "Muzzarella",
+     "Huevo",
+     "Granos"
+    ]
+   },
+   {
+    "name": "Hamburguesa tradicional · x2",
+    "price": 400,
+    "emoji": "🍔",
+    "ingredients": [
+     "Aderezos",
+     "Lechuga",
+     "Tomate",
+     "Jamón",
+     "Panceta",
+     "Muzzarella",
+     "Huevo",
+     "Granos"
+    ]
+   },
+   {
+    "name": "Hamburguesa tradicional · x3",
+    "price": 500,
+    "emoji": "🍔",
+    "ingredients": [
+     "Aderezos",
+     "Lechuga",
+     "Tomate",
+     "Jamón",
+     "Panceta",
+     "Muzzarella",
+     "Huevo",
+     "Granos"
+    ]
+   },
+   {
+    "name": "Hamburguesa mexicana · x1",
+    "price": 310,
+    "emoji": "🍔",
+    "ingredients": [
+     "BBQ",
+     "Salteado",
+     "Ají catalán",
+     "Salsa picante",
+     "Panceta",
+     "Muzzarella",
+     "Huevo",
+     "Tomate"
+    ]
+   },
+   {
+    "name": "Hamburguesa mexicana · x2",
+    "price": 410,
+    "emoji": "🍔",
+    "ingredients": [
+     "BBQ",
+     "Salteado",
+     "Ají catalán",
+     "Salsa picante",
+     "Panceta",
+     "Muzzarella",
+     "Huevo",
+     "Tomate"
+    ]
+   },
+   {
+    "name": "Hamburguesa mexicana · x3",
+    "price": 510,
+    "emoji": "🍔",
+    "ingredients": [
+     "BBQ",
+     "Salteado",
+     "Ají catalán",
+     "Salsa picante",
+     "Panceta",
+     "Muzzarella",
+     "Huevo",
+     "Tomate"
+    ]
+   },
+   {
+    "name": "Hamburguesa tentación · x1",
+    "price": 340,
+    "emoji": "🍔",
+    "ingredients": [
+     "BBQ",
+     "Pepinillos",
+     "Cheddar",
+     "Cebolla caramelizada",
+     "Panceta",
+     "Aros de cebolla"
+    ]
+   },
+   {
+    "name": "Hamburguesa tentación · x2",
+    "price": 440,
+    "emoji": "🍔",
+    "ingredients": [
+     "BBQ",
+     "Pepinillos",
+     "Cheddar",
+     "Cebolla caramelizada",
+     "Panceta",
+     "Aros de cebolla"
+    ]
+   },
+   {
+    "name": "Hamburguesa tentación · x3",
+    "price": 540,
+    "emoji": "🍔",
+    "ingredients": [
+     "BBQ",
+     "Pepinillos",
+     "Cheddar",
+     "Cebolla caramelizada",
+     "Panceta",
+     "Aros de cebolla"
+    ]
+   },
+   {
+    "name": "Hamburguesa hawaiana · x1",
+    "price": 290,
+    "emoji": "🍔",
+    "ingredients": [
+     "Aderezos",
+     "Pepinillos",
+     "Lechuga",
+     "Tomate",
+     "Muzzarella",
+     "Ananá",
+     "Huevo"
+    ]
+   },
+   {
+    "name": "Hamburguesa hawaiana · x2",
+    "price": 370,
+    "emoji": "🍔",
+    "ingredients": [
+     "Aderezos",
+     "Pepinillos",
+     "Lechuga",
+     "Tomate",
+     "Muzzarella",
+     "Ananá",
+     "Huevo"
+    ]
+   },
+   {
+    "name": "Hamburguesa hawaiana · x3",
+    "price": 470,
+    "emoji": "🍔",
+    "ingredients": [
+     "Aderezos",
+     "Pepinillos",
+     "Lechuga",
+     "Tomate",
+     "Muzzarella",
+     "Ananá",
+     "Huevo"
+    ]
+   },
+   {
+    "name": "Hamburguesa de pollo · Común",
+    "price": 180,
+    "emoji": "🍔",
+    "ingredients": [
+     "Big Mac",
+     "Lechuga",
+     "Tomate",
+     "Huevo"
+    ]
+   },
+   {
+    "name": "Hamburguesa de pollo · Completa",
+    "price": 250,
+    "emoji": "🍔",
+    "ingredients": [
+     "Big Mac",
+     "Lechuga",
+     "Tomate",
+     "Huevo",
+     "Muzzarella",
+     "Salteado",
+     "Pepinillos"
+    ]
+   },
+   {
+    "name": "Milanesa cheddar",
+    "price": 510,
+    "emoji": "🍽",
+    "ingredients": []
+   },
+   {
+    "name": "Porcion Muzza",
+    "price": 200,
+    "emoji": "🍽",
+    "ingredients": []
+   },
+   {
+    "name": "Brochets",
+    "price": 450,
+    "emoji": "🍽",
+    "ingredients": []
+   },
+   {
+    "name": "Medio taco",
+    "price": 220,
+    "emoji": "🍽",
+    "ingredients": []
+   },
+   {
+    "name": "Churrasco con guarnicion",
+    "price": 350,
+    "emoji": "🍽",
+    "ingredients": [
+     "Churrasco",
+     "lechuga",
+     "tomate"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Pizzas",
+  "products": [
+   {
+    "name": "Pizza Muzzarella · 1/2M",
+    "price": 350,
+    "emoji": "🍕",
+    "ingredients": []
+   },
+   {
+    "name": "Pizza Muzzarella · 1M",
+    "price": 650,
+    "emoji": "🍕",
+    "ingredients": []
+   },
+   {
+    "name": "Pizza Parrillera · 1/2M",
+    "price": 420,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Chorizo",
+     "Chimichurri"
+    ]
+   },
+   {
+    "name": "Pizza Parrillera · 1M",
+    "price": 730,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Chorizo",
+     "Chimichurri"
+    ]
+   },
+   {
+    "name": "Pizza Hawaiana · 1/2M",
+    "price": 440,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Ananá",
+     "Jamón"
+    ]
+   },
+   {
+    "name": "Pizza Hawaiana · 1M",
+    "price": 740,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Ananá",
+     "Jamón"
+    ]
+   },
+   {
+    "name": "Pizza Mexicana · 1/2M",
+    "price": 430,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Ají catalán",
+     "Salteado"
+    ]
+   },
+   {
+    "name": "Pizza Mexicana · 1M",
+    "price": 740,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Ají catalán",
+     "Salteado"
+    ]
+   },
+   {
+    "name": "Pizza Capresse · 1/2M",
+    "price": 390,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Tomate",
+     "Albahaca"
+    ]
+   },
+   {
+    "name": "Pizza Capresse · 1M",
+    "price": 710,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Tomate",
+     "Albahaca"
+    ]
+   },
+   {
+    "name": "Pizza Vegetariana · 1/2M",
+    "price": 460,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Tomate",
+     "Albahaca"
+    ]
+   },
+   {
+    "name": "Pizza Vegetariana · 1M",
+    "price": 820,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Tomate",
+     "Albahaca"
+    ]
+   },
+   {
+    "name": "Pizza BBQ · 1/2M",
+    "price": 420,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Bondiola",
+     "Cebolla",
+     "BBQ"
+    ]
+   },
+   {
+    "name": "Pizza BBQ · 1M",
+    "price": 780,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Bondiola",
+     "Cebolla",
+     "BBQ"
+    ]
+   },
+   {
+    "name": "Pizza Champiñones · 1/2M",
+    "price": 430,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Cebolla",
+     "Champiñones"
+    ]
+   },
+   {
+    "name": "Pizza Champiñones · 1M",
+    "price": 790,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Cebolla",
+     "Champiñones"
+    ]
+   },
+   {
+    "name": "Pizza Boloness · 1/2M",
+    "price": 380,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Pollo",
+     "BBQ"
+    ]
+   },
+   {
+    "name": "Pizza Boloness · 1M",
+    "price": 700,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Pollo",
+     "BBQ"
+    ]
+   },
+   {
+    "name": "Pizza Cheddar y bacon · 1/2M",
+    "price": 430,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Panceta",
+     "Cheddar"
+    ]
+   },
+   {
+    "name": "Pizza Cheddar y bacon · 1M",
+    "price": 770,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Panceta",
+     "Cheddar"
+    ]
+   },
+   {
+    "name": "Pizza Caballo · 1/2M",
+    "price": 430,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Huevo",
+     "Fritas"
+    ]
+   },
+   {
+    "name": "Pizza Caballo · 1M",
+    "price": 770,
+    "emoji": "🍕",
+    "ingredients": [
+     "Salsa",
+     "Muzzarella",
+     "Huevo",
+     "Fritas"
+    ]
+   },
+   {
+    "name": "1/2 Chivipizza",
+    "price": 520,
+    "emoji": "🍽",
+    "ingredients": [
+     "Carne",
+     "Morron",
+     "Cebolla",
+     "huevo",
+     "fritas"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Milanesas y Chivitos",
+  "products": [
+   {
+    "name": "Mila al plato c/Fritas",
+    "price": 410,
+    "emoji": "🥩",
+    "ingredients": []
+   },
+   {
+    "name": "Mila al pan · Común",
+    "price": 350,
+    "emoji": "🥩",
+    "ingredients": [
+     "Aderezos",
+     "Lechuga",
+     "Tomate"
+    ]
+   },
+   {
+    "name": "Mila al pan · Completa",
+    "price": 450,
+    "emoji": "🥩",
+    "ingredients": [
+     "Aderezos",
+     "Lechuga",
+     "Tomate",
+     "Huevo",
+     "Muzzarella",
+     "Jamón",
+     "Panceta"
+    ]
+   },
+   {
+    "name": "Mila completa en 2 panes",
+    "price": 690,
+    "emoji": "🥩",
+    "ingredients": []
+   },
+   {
+    "name": "Milanesa napolitana c/fritas · x1",
+    "price": 550,
+    "emoji": "🥩",
+    "ingredients": [
+     "Jamón",
+     "Tomate",
+     "Panceta",
+     "Huevo",
+     "Muzzarella",
+     "Salsa",
+     "Guarnición"
+    ]
+   },
+   {
+    "name": "Milanesa napolitana c/fritas · x2",
+    "price": 810,
+    "emoji": "🥩",
+    "ingredients": [
+     "Jamón",
+     "Tomate",
+     "Panceta",
+     "Huevo",
+     "Muzzarella",
+     "Salsa",
+     "Guarnición"
+    ]
+   },
+   {
+    "name": "Chivito al pan",
+    "price": 410,
+    "emoji": "🥩",
+    "ingredients": [
+     "Aderezos",
+     "Lechuga",
+     "Tomate",
+     "Jamón",
+     "Muzzarella",
+     "Panceta",
+     "Huevo",
+     "Salteado",
+     "Fritas"
+    ]
+   },
+   {
+    "name": "Chivito al plato · x1",
+    "price": 600,
+    "emoji": "🥩",
+    "ingredients": [
+     "Jamón",
+     "Muzzarella",
+     "Panceta",
+     "Huevo",
+     "Salteado",
+     "Guarnición"
+    ]
+   },
+   {
+    "name": "Chivito al plato · x2",
+    "price": 890,
+    "emoji": "🥩",
+    "ingredients": [
+     "Jamón",
+     "Muzzarella",
+     "Panceta",
+     "Huevo",
+     "Salteado",
+     "Guarnición"
+    ]
+   },
+   {
+    "name": "Milanesas tipo nuggets con guarnicion",
+    "price": 350,
+    "emoji": "🍽",
+    "ingredients": [
+     "2 Milanesas de pollo",
+     "Fritas",
+     "Salsa"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Panchos y Adicionales",
+  "products": [
+   {
+    "name": "Pizza Burguer · Grande",
+    "price": 750,
+    "emoji": "🌭",
+    "ingredients": [
+     "Jamón",
+     "Tomate",
+     "Panceta",
+     "Huevo",
+     "Muzzarella",
+     "Salsa",
+     "Fritas"
+    ]
+   },
+   {
+    "name": "Pizza Burguer · Individual",
+    "price": 370,
+    "emoji": "🌭",
+    "ingredients": []
+   },
+   {
+    "name": "Bauru · Solo",
+    "price": 680,
+    "emoji": "🌭",
+    "ingredients": [
+     "Aderezos",
+     "Tomate",
+     "Lechuga",
+     "Panceta",
+     "Huevo",
+     "Muzzarella",
+     "Jamón",
+     "Granos"
+    ]
+   },
+   {
+    "name": "Bauru · + fritas",
+    "price": 799,
+    "emoji": "🌭",
+    "ingredients": [
+     "Aderezos",
+     "Tomate",
+     "Lechuga",
+     "Panceta",
+     "Huevo",
+     "Muzzarella",
+     "Jamón",
+     "Granos"
+    ]
+   },
+   {
+    "name": "Bauru · + fritas + jugo",
+    "price": 899,
+    "emoji": "🌭",
+    "ingredients": [
+     "Aderezos",
+     "Tomate",
+     "Lechuga",
+     "Panceta",
+     "Huevo",
+     "Muzzarella",
+     "Jamón",
+     "Granos"
+    ]
+   },
+   {
+    "name": "Gramajo · x1",
+    "price": 300,
+    "emoji": "🌭",
+    "ingredients": [
+     "Salteado",
+     "Panceta",
+     "Huevo",
+     "Muzzarella",
+     "Jamón",
+     "Fritas"
+    ]
+   },
+   {
+    "name": "Gramajo · x2",
+    "price": 450,
+    "emoji": "🌭",
+    "ingredients": [
+     "Salteado",
+     "Panceta",
+     "Huevo",
+     "Muzzarella",
+     "Jamón",
+     "Fritas"
+    ]
+   },
+   {
+    "name": "Picada Caliente",
+    "price": 690,
+    "emoji": "🌭",
+    "ingredients": [
+     "Aros de cebolla",
+     "Noisette",
+     "Brochet",
+     "Fritas",
+     "Milanesas",
+     "Rústicas",
+     "Arrolladitos primavera"
+    ]
+   },
+   {
+    "name": "Fritas · Chicas",
+    "price": 80,
+    "emoji": "🌭",
+    "ingredients": []
+   },
+   {
+    "name": "Fritas · Grandes",
+    "price": 210,
+    "emoji": "🌭",
+    "ingredients": []
+   },
+   {
+    "name": "Fritas con Cheddar y Bacon",
+    "price": 300,
+    "emoji": "🌭",
+    "ingredients": []
+   },
+   {
+    "name": "Salchipapa",
+    "price": 300,
+    "emoji": "🌭",
+    "ingredients": []
+   },
+   {
+    "name": "Pancho · Común",
+    "price": 110,
+    "emoji": "🌭",
+    "ingredients": [
+     "Aderezos",
+     "Papitas"
+    ]
+   },
+   {
+    "name": "Pancho · Completo",
+    "price": 180,
+    "emoji": "🌭",
+    "ingredients": [
+     "Aderezos",
+     "Papitas",
+     "Muzzarella"
+    ]
+   },
+   {
+    "name": "Pancho · De la casa",
+    "price": 220,
+    "emoji": "🌭",
+    "ingredients": [
+     "Aderezos",
+     "Papitas",
+     "Muzzarella",
+     "Jamón",
+     "Panceta",
+     "Granos"
+    ]
+   },
+   {
+    "name": "Tacos",
+    "price": 490,
+    "emoji": "🌭",
+    "ingredients": []
+   },
+   {
+    "name": "Arrolladitos primavera",
+    "price": 280,
+    "emoji": "🍽",
+    "ingredients": [
+     "12 Arrolladitos"
+    ]
+   },
+   {
+    "name": "Salchipapa",
+    "price": 300,
+    "emoji": "🍽",
+    "ingredients": []
+   },
+   {
+    "name": "Panchito con fritas",
+    "price": 200,
+    "emoji": "🍽",
+    "ingredients": []
+   }
+  ]
+ },
+ {
+  "name": "Bebidas",
+  "products": [
+   {
+    "name": "Refresco · Lata",
+    "price": 50,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Refresco · 600 ml",
+    "price": 70,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Refresco · Litro",
+    "price": 100,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Refresco · 2 L",
+    "price": 170,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Norteña",
+    "price": 80,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Skool",
+    "price": 80,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Patricia · Lata",
+    "price": 100,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Patricia · Litro",
+    "price": 250,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Corona",
+    "price": 100,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Vinos",
+    "price": 190,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Agua Vitale 1,75 L",
+    "price": 80,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Pomelo Paso de los Toros 2,5 L",
+    "price": 180,
+    "emoji": "🥤",
+    "ingredients": []
+   },
+   {
+    "name": "Zillertal",
+    "price": 120,
+    "emoji": "🍽",
+    "ingredients": []
+   }
+  ]
+ },
+ {
+  "name": "Postres",
+  "products": [
+   {
+    "name": "Vasitos",
+    "price": 180,
+    "emoji": "🍮",
+    "ingredients": []
+   },
+   {
+    "name": "Rogel individual",
+    "price": 130,
+    "emoji": "🍮",
+    "ingredients": []
+   },
+   {
+    "name": "Isla flotante porcion",
+    "price": 150,
+    "emoji": "🍮",
+    "ingredients": []
+   }
+  ]
+ }
+]
