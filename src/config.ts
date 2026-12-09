@@ -2,7 +2,7 @@
 export const SHOP = {
   name: "Nueva Pizzería Tacuarembó",
   // Formato internacional sin "+" ni espacios (Uruguay = 598, sin el 0 inicial).
-  // Por ahora los pedidos llegan al WhatsApp de prueba de Logic Lab (se cambia por el de la clienta al entregar).
-  whatsapp: "59892945696",
+  // WhatsApp de la clienta (098 913 081): ahi le llegan los pedidos.
+  whatsapp: "59898913081",
   currency: "$",
 };
