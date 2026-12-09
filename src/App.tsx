@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { SHOP } from "./config";
 import { Food } from "./Food";
 import { MENU, type Dish } from "./menu";
+import { track } from "./track";
 
 type Cart = Record<string, number>; // clave = idPlato|numeroVariante
 type Customer = { name: string; mode: "retiro" | "delivery"; address: string; note: string };
@@ -104,8 +105,30 @@ export function App() {
   const total = lines.reduce((sum, line) => sum + line.price * line.qty, 0);
   const count = lines.reduce((sum, line) => sum + line.qty, 0);
 
+  // Entrada: una vez por visita (recargar la pagina no cuenta de nuevo).
+  useEffect(() => {
+    try {
+      if (window.sessionStorage.getItem("eme-menu-entrada")) return;
+      window.sessionStorage.setItem("eme-menu-entrada", "1");
+    } catch {
+      // Sin storage: se cuenta igual.
+    }
+    track("entrada");
+  }, []);
+
   function add(key: string) {
     setCart((current) => ({ ...current, [key]: (current[key] ?? 0) + 1 }));
+    track("agregar", lineOf(key, 1)?.title);
+  }
+  function openSheet() {
+    setSheetOpen(true);
+    track("carrito", summary());
+  }
+  // Resumen sin datos personales: cuantos productos, cuanto suma y si es retiro o delivery.
+  function summary(withMode = false) {
+    const parts = [count + (count === 1 ? " producto" : " productos"), money(total)];
+    if (withMode) parts.push(customer.mode);
+    return parts.join(" · ");
   }
   // La cruz saca el producto completo del pedido, sin importar cuantos habia.
   function removeAll(key: string) {
@@ -126,6 +149,7 @@ export function App() {
   // Cada categoria es como una pestaña: se muestra SOLO esa. Se sube lo justo para ver el comienzo de la lista.
   function pick(id: string) {
     setActive(id);
+    track("categoria", MENU.find((cat) => cat.id === id)?.name);
     requestAnimationFrame(() => {
       const main = menuRef.current;
       if (!main) return;
@@ -152,6 +176,7 @@ export function App() {
       customer.mode === "delivery" ? "Delivery a: " + customer.address.trim() + " (el envío se confirma por acá)" : "Retiro en el local",
       ...(customer.note.trim() ? ["Aclaración: " + customer.note.trim()] : []),
     ].join("\n");
+    track("whatsapp", summary(true));
     window.open("https://wa.me/" + SHOP.whatsapp + "?text=" + encodeURIComponent(text), "_blank", "noopener");
   }
 
@@ -221,7 +246,7 @@ export function App() {
       </main>
 
       {count > 0 && !sheetOpen && (
-        <button type="button" className="cartbar" onClick={() => setSheetOpen(true)}>
+        <button type="button" className="cartbar" onClick={openSheet}>
           <span className="cartbar-count">{count}</span>
           <span>Ver mi pedido</span>
           <strong>{money(total)}</strong>
