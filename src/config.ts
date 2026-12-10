@@ -6,7 +6,8 @@ export const IS_DEMO = typeof window !== "undefined" && new URLSearchParams(wind
 export const SHOP = {
   name: "Nueva Pizzería Tacuarembó",
   // Formato internacional sin "+" ni espacios (Uruguay = 598, sin el 0 inicial).
-  // WhatsApp de la clienta (098 913 081): ahi le llegan los pedidos.
-  whatsapp: IS_DEMO ? "59892945696" : "59898913081",
+  // 10/12/2026 (pedido del usuario): TODOS los pedidos llegan a Logic Lab (092 945 696).
+  // El de la clienta era 59898913081 (098 913 081): para volver, poner ese numero aca.
+  whatsapp: "59892945696",
   currency: "$",
 };
