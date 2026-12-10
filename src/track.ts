@@ -21,7 +21,9 @@ function randomId() {
 
 function resolveVisitorId() {
   try {
-    const markAsOwn = new URLSearchParams(window.location.search).get("yo") === "1";
+    // ?demo=1 (link de muestra) tampoco cuenta como uso de la clienta.
+    const params = new URLSearchParams(window.location.search);
+    const markAsOwn = params.get("yo") === "1" || params.get("demo") === "1";
     let visitorId = window.localStorage.getItem(VISITOR_KEY);
     if (!visitorId || (markAsOwn && !visitorId.startsWith("yo-"))) {
       visitorId = `${markAsOwn ? "yo-" : ""}${randomId()}`.slice(0, 40);
